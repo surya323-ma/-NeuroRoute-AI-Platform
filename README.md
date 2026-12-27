@@ -126,3 +126,4 @@ This project is licensed under the MIT License.
 ---
 
 🔥 *If you like this project, don’t forget to star the repository!*
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/surya323-ma/-neuroroute-ai-platform?utm_source=readme&utm_medium=badge)
